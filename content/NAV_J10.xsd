@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J10/2.19.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J10/2.20.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J10/2.19.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J10/2.20.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <element name="Doc_NAV_J10"
@@ -3525,7 +3525,6 @@
          <enumeration value="8194"/>
          <enumeration value="8195"/>
          <enumeration value="8196"/>
-         <enumeration value="8200"/>
          <enumeration value="8200"/>
          <enumeration value="8201"/>
          <enumeration value="8202"/>
@@ -8177,7 +8176,6 @@
          <enumeration value="Királyszentistván"/>
          <enumeration value="Litér"/>
          <enumeration value="Veszprém"/>
-         <enumeration value="Nagyvázsony"/>
          <enumeration value="Veszprém"/>
          <enumeration value="Veszprém"/>
          <enumeration value="Veszprém"/>
